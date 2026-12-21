@@ -1,31 +1,18 @@
-
-
 history = []
-
-
-# Addition
 def add(a, b):
     return a + b
 
-
-# Subtraction
 def subtract(a, b):
     return a - b
-
-
-# Multiplication
+    
 def multiply(a, b):
     return a * b
 
-
-# Division
 def divide(a, b):
     if b == 0:
         return None
     return a / b
-
-
-# Display calculator menu
+    
 def show_menu():
     print("\n" + "=" * 35)
     print("       SMART CALCULATOR")
@@ -38,8 +25,6 @@ def show_menu():
     print("6. Exit")
     print("=" * 35)
 
-
-# Main calculator program
 def main():
 
     print("\nWelcome to Smart Calculator!")
@@ -50,13 +35,10 @@ def main():
 
         choice = input("Enter your choice (1-6): ").strip()
 
-        # Exit option
         if choice == "6":
             print("\nThank you for using Smart Calculator!")
             print("Goodbye!")
             break
-
-        # History option
         if choice == "5":
             if history:
                 print("\n--- Calculation History ---")
@@ -66,12 +48,10 @@ def main():
                 print("\nNo calculations available yet.")
             continue
 
-        # Validate menu choice
         if choice not in ["1", "2", "3", "4"]:
             print("\nInvalid choice! Please select 1-6.")
             continue
 
-        # Get number inputs
         try:
             num1 = float(input("Enter first number: "))
             num2 = float(input("Enter second number: "))
@@ -79,8 +59,6 @@ def main():
         except ValueError:
             print("\nInvalid input! Please enter numbers only.")
             continue
-
-        # Perform selected operation
         if choice == "1":
             result = add(num1, num2)
             operator = "+"
@@ -97,7 +75,6 @@ def main():
             result = divide(num1, num2)
             operator = "/"
 
-        # Display and store result
         if result is None:
             print("\nError: Cannot divide by zero!")
 
