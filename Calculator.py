@@ -1,10 +1,5 @@
 
-# ==========================================
-# SMART CALCULATOR CLI APP
-# Python Developer Internship - Task 1
-# ==========================================
 
-# Store calculation history
 history = []
 
 
