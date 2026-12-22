@@ -39,7 +39,7 @@ operations through an interactive menu.
 - Lists
 
 ## Author
-Python Developer Intern
+SIRI VENNELA
 
 ## Project
 Internship Task 1 - Calculator CLI App
